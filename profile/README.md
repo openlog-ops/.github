@@ -7,7 +7,7 @@
 一个 Web 面板，把「看」和「动手」放进同一个地方：日志采集与实时告警、GPU / MFU 监控、
 Docker over SSH、远程服务器运维，以及 AI Infra —— 让模型真的跑起来，并且退得回去。
 
-[主仓库](https://github.com/openlog-ops/OpenLog) · [官网](https://xiaobingan.github.io/OpenLog/) · [部署手册](https://github.com/openlog-ops/OpenLog/blob/node/deploy/MANUAL.md) · [更新日志](https://github.com/openlog-ops/OpenLog/blob/node/CHANGELOG.md)
+[主仓库](https://github.com/XiaoBinGan/OpenLog) · [官网](https://xiaobingan.github.io/OpenLog/) · [部署手册](https://github.com/XiaoBinGan/OpenLog/blob/node/deploy/MANUAL.md) · [更新日志](https://github.com/XiaoBinGan/OpenLog/blob/node/CHANGELOG.md)
 
 </div>
 
@@ -49,11 +49,11 @@ Node 22 · Express · React 18 · Vite · Tailwind · better-sqlite3 / PostgreSQ
 ## 开始使用
 
 ```bash
-git clone https://github.com/openlog-ops/OpenLog && cd OpenLog
+git clone https://github.com/XiaoBinGan/OpenLog && cd OpenLog
 npm install && npm run build && npm start     # http://127.0.0.1:3001/
 ```
 
-离线机器、一键部署、升级与**卸载**：见 [部署手册](https://github.com/openlog-ops/OpenLog/blob/node/deploy/MANUAL.md)。
+离线机器、一键部署、升级与**卸载**：见 [部署手册](https://github.com/XiaoBinGan/OpenLog/blob/node/deploy/MANUAL.md)。
 
 ## 许可
 
